@@ -27,4 +27,11 @@ Then visit `http://localhost:4173`.
 
 ```powershell
 node --test tests/calculator.test.js
+python -m unittest discover -s tests -p "test_*.py"
 ```
+
+## Deploy the Streamlit app
+
+The Streamlit version is `streamlit_app.py`. Deploy it on Streamlit Community Cloud by connecting the GitHub repository and selecting `streamlit_app.py` as the app entry point:
+
+[Open Streamlit Community Cloud deployment](https://share.streamlit.io/deploy?repository=goyalakrit-cyber%2FSanta-2026-The-Elf-Calculator&branch=main&mainModule=streamlit_app.py)
