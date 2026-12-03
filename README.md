@@ -9,7 +9,8 @@ A responsive, festive calculator workspace for solving 1,000 deterministic toy-m
 - Add, subtract, multiply, and exact-integer division operations
 - Target fulfillment tracking
 - Searchable station list
-- Generated solutions and a program runner
+- Exact integer arithmetic, with explicit feedback for invalid operations
+- Verified shortest programs and a program runner
 - Responsive light and dark workshop themes
 
 ## Run locally
@@ -21,3 +22,9 @@ python -m http.server 4173
 ```
 
 Then visit `http://localhost:4173`.
+
+## Run tests
+
+```powershell
+node --test tests/calculator.test.js
+```

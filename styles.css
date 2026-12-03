@@ -47,6 +47,8 @@ button { cursor: pointer; }
 .top-actions { display: flex; align-items: center; gap: 10px; }
 .status-pill { height: 36px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 0 13px; color: #b8c9c1; font-size: 12px; }
 .status-pill i { width: 7px; height: 7px; border-radius: 50%; background: #66b28d; box-shadow: 0 0 12px #66b28d; }
+.status-pill.error { color: #ffaaa1; border-color: rgba(232, 99, 86, .35); }
+.status-pill.error i { background: #e86356; box-shadow: 0 0 12px #e86356; }
 .icon-btn { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--cream); }
 
 .app-shell { min-height: calc(100vh - 78px); display: grid; grid-template-columns: 270px minmax(0, 1fr); }
@@ -128,6 +130,7 @@ button { cursor: pointer; }
 .solution-head { display: flex; align-items: center; justify-content: space-between; }
 .solution-head h3 { margin: 0; font-size: 15px; }
 .run-btn { border: 1px solid rgba(233,185,73,.28); background: transparent; color: var(--gold); }
+.run-btn:disabled { cursor: default; opacity: .5; }
 .solution-steps { max-height: 180px; overflow-y: auto; margin: 14px 0 0; padding: 0 0 0 24px; color: #c6d3cd; font: 500 11px "DM Mono", monospace; }
 .solution-steps li { padding: 5px 0; }
 
