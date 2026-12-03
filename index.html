@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071a14" />
+    <title>Santa 2026 | The Elf Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Elf Calculator home">
+        <span class="brand-mark">e<span class="spark">✦</span></span>
+        <span>
+          <strong>Elf Calculator</strong>
+          <small>SANTA’S WORKSHOP • 2026</small>
+        </span>
+      </a>
+      <div class="top-actions">
+        <span class="status-pill"><i></i> <span id="statusText">Workshop online</span></span>
+        <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="side-heading">
+          <div>
+            <p class="eyebrow">Toy-making stations</p>
+            <h1>1,000 puzzles</h1>
+          </div>
+          <span id="puzzleCount" class="count-badge">001</span>
+        </div>
+
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search station..." autocomplete="off" />
+        </label>
+
+        <div id="stationList" class="station-list" role="list"></div>
+      </aside>
+
+      <section class="workspace">
+        <div class="workspace-head">
+          <div>
+            <p class="eyebrow" id="stationCode">STATION 001</p>
+            <h2 id="puzzleTitle">Candy Cane Counter</h2>
+          </div>
+          <div class="head-actions">
+            <button id="resetBtn" class="secondary-btn" type="button"><span>↺</span> Reset</button>
+            <button id="solveBtn" class="primary-btn" type="button"><span>✦</span> Find solution</button>
+          </div>
+        </div>
+
+        <div class="goal-card">
+          <div class="goal-label">
+            <span class="goal-icon">◎</span>
+            <div>
+              <p>Production targets</p>
+              <small>Fill each target with an exact value</small>
+            </div>
+          </div>
+          <div id="targetList" class="target-list"></div>
+          <div class="progress-wrap">
+            <div class="progress-meta"><span>Order fulfillment</span><strong id="progressText">0 / 0</strong></div>
+            <div class="progress-track"><div id="progressBar"></div></div>
+          </div>
+        </div>
+
+        <div class="calculator-panel">
+          <div class="calculator-head">
+            <div>
+              <p class="eyebrow">Storage bay</p>
+              <h3>48 registers</h3>
+            </div>
+            <span id="instructionCount" class="instruction-count">0 instructions</span>
+          </div>
+
+          <div id="registerGrid" class="register-grid" aria-label="Calculator storage slots"></div>
+
+          <div class="operation-dock">
+            <div class="slot-select">
+              <label for="slotA">A</label>
+              <select id="slotA"></select>
+            </div>
+            <div id="operatorList" class="operator-list" aria-label="Operation">
+              <button type="button" data-op="+" class="active">+</button>
+              <button type="button" data-op="-">−</button>
+              <button type="button" data-op="*">×</button>
+              <button type="button" data-op="/">÷</button>
+            </div>
+            <div class="slot-select">
+              <label for="slotB">B</label>
+              <select id="slotB"></select>
+            </div>
+            <div class="equals">=</div>
+            <div class="slot-select destination">
+              <label for="slotResult">Store in</label>
+              <select id="slotResult"></select>
+            </div>
+            <button id="applyBtn" class="apply-btn" type="button">Apply</button>
+          </div>
+        </div>
+
+        <section id="solutionPanel" class="solution-panel" hidden>
+          <div class="solution-head">
+            <div>
+              <p class="eyebrow">Generated program</p>
+              <h3 id="solutionTitle">No solution yet</h3>
+            </div>
+            <button id="runSolutionBtn" class="run-btn" type="button">Run program</button>
+          </div>
+          <ol id="solutionSteps" class="solution-steps"></ol>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
